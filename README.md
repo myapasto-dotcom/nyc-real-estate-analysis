@@ -1,7 +1,7 @@
 # nyc-real-estate-analysis
-##NYC Real Estate Market Analysis | 2021-2026
+## NYC Real Estate Market Analysis | 2021-2026
 
-##Project Overview
+## Project Overview
 This financial analytics project examines real estate market trends across New York City's five boroughs over a five-year period. This analysis explores property appreciation, rental market growth, and estimated gross rental yields to identify differences in potential real estate investment opportunities.
 
 ##Project Objectives
